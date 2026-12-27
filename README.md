@@ -11,29 +11,6 @@ This profile contains selected projects, courses I designed and authored, and op
 
 Most of the production systems I have worked on are proprietary and cannot be published due to company confidentiality policies. My production contributions are maintained in internal GitLab repositories. The projects presented here demonstrate similar engineering approaches through independent applications, educational materials, and open-source contributions.
 
-## Featured Projects
-
-### [Math Tutor](https://github.com/EvgeniyS99/math_tutor)
-
-An AI-powered math tutor designed to guide users through problem solving rather than simply return an answer.
-
-The project includes:
-
-* LangGraph-based workflows for hints, guided solutions, and answer evaluation;
-* a FastAPI backend;
-* a PostgreSQL-backed repository of solved problems;
-* support for open-source model serving with vLLM, TGI, and Ollama.
-
-**Tech stack:** Python, FastAPI, LangChain/LangGraph, PostgreSQL, vLLM, TGI, Ollama
-
-### University Navigator — Coming Soon
-
-A LangGraph-based assistant for university applicants and students.
-
-The project combines program matching, required-document checklists, and a RAG assistant over official university admission rules and educational documents.
-
-**Tech stack:** Python, FastAPI, LangChain/LangGraph, RAG, PostgreSQL
-
 ## Courses I Designed and Authored
 
 ### [ITMO LLM 101](https://github.com/EvgeniyS99/itmo-llm-101)
@@ -62,6 +39,27 @@ A practical Python course that I designed and delivered internally at Gazprom Ne
 * networking, WSGI, ASGI, and FastAPI-based asynchronous services.
 
 ## Selected ML Projects
+
+### [Math Tutor](https://github.com/EvgeniyS99/math_tutor)
+
+An AI-powered math tutor designed to guide users through problem solving rather than simply return an answer.
+
+The project includes:
+
+* LangGraph-based workflows for hints, guided solutions, and answer evaluation;
+* a FastAPI backend;
+* a PostgreSQL-backed repository of solved problems;
+* support for open-source model serving with vLLM, TGI, and Ollama.
+
+**Tech stack:** Python, FastAPI, LangChain/LangGraph, PostgreSQL, vLLM, TGI, Ollama
+
+### University Navigator — Coming Soon
+
+A LangGraph-based assistant for university applicants and students.
+
+The project combines program matching, required-document checklists, and a RAG assistant over official university admission rules and educational documents.
+
+**Tech stack:** Python, FastAPI, LangChain/LangGraph, RAG, PostgreSQL
 
 ### [ConvNet Architectures and Seismic Denoising](https://github.com/EvgeniyS99/convnet-architectures-and-seismic-denoising)
 
