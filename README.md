@@ -1,6 +1,6 @@
 # Hi, I'm Evgenii Strievich 👋
 
-I'm an **ML/AI Engineer** with 4+ years of experience building production-oriented machine learning systems across **computer vision, time-series modeling, and LLM applications**.
+I'm an **ML/AI Engineer** with 4 years of experience building production-oriented machine learning systems across **computer vision, time-series modeling, and LLM applications**.
 
 This profile contains selected projects, courses I designed and authored, and open-source contributions related to:
 
@@ -43,7 +43,7 @@ A practical LLM engineering course that I **designed and taught at ITMO Universi
 * transformer architecture and inference optimization, including KV cache, batching, and quantization;
 * local and hosted LLM serving with vLLM and Ollama;
 * agentic workflows and application development with LangChain and LangGraph;
-* FastAPI backends and Python-based frontend development with Gradio;
+* FastAPI backends and modern approaches to frontend development;
 * retrieval-augmented generation (RAG) and advanced retrieval techniques;
 * evaluation and observability of LLM systems;
 * ML system design and practical software and ML engineering best practices;
