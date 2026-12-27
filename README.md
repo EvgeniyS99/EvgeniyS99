@@ -1,6 +1,6 @@
 # Hi, I'm Evgenii Strievich 👋
 
-I'm an **ML/AI Engineer** with 3.5+ years of experience building production-oriented machine learning systems across **computer vision, time-series modeling, and LLM applications**.
+I'm an **ML/AI Engineer** with 4+ years of experience building production-oriented machine learning systems across **computer vision, time-series modeling, and LLM applications**.
 
 This profile contains selected projects, courses I designed and authored, and open-source contributions related to:
 
@@ -40,13 +40,14 @@ The project combines program matching, required-document checklists, and a RAG a
 
 A practical LLM engineering course that I **designed and taught at ITMO University**. It covers:
 
-* transformer architecture, KV cache, quantization, and inference optimization;
-* open-source model serving with vLLM, TGI, and Ollama;
-* LangChain and LangGraph workflows;
-* FastAPI-based LLM services;
-* interactive user interfaces for LLM applications with Gradio;
-* tracing, observability, and evaluation with Langfuse;
-* agentic applications and production-oriented LLM system design.
+* transformer architecture and inference optimization, including KV cache, batching, and quantization;
+* local and hosted LLM serving with vLLM and Ollama;
+* agentic workflows and application development with LangChain and LangGraph;
+* FastAPI backends and Python-based frontend development with Gradio;
+* retrieval-augmented generation (RAG) and advanced retrieval techniques;
+* evaluation and observability of LLM systems;
+* ML system design and practical software and ML engineering best practices;
+* guardrails and AI security.
 
 The repository contains course presentations, practical materials, runnable examples, and exercises covering the development, evaluation, and deployment of complete LLM applications.
 
